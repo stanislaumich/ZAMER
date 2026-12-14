@@ -1,0 +1,19 @@
+17.09.2024 11:04:03.660 - Запуск Modbus TCP/RTU Эмулятор
+17.09.2024 11:04:10.257 - TModbusTCPServer.Create
+17.09.2024 11:04:14.731 - TModbusTCPServer.Start
+17.09.2024 11:04:14.731 - TTCPAccept.Create IN, Port = 502
+17.09.2024 11:04:14.732 - TTCPAccept.Create OUT
+17.09.2024 11:04:14.732 - TTCPAccept.Execute IN
+17.09.2024 11:04:14.732 - TTCPAccept.InitSocket IN
+17.09.2024 11:04:14.733 - TTCPAccept.InitSocket - OUT
+17.09.2024 11:04:47.690 - TModbusTCPServer.ClientConnectEvent
+17.09.2024 11:04:47.692 - TModbusTCPServer.AddClient
+17.09.2024 11:04:47.692 - TModbusTCPClient.Start
+17.09.2024 11:04:47.692 - TTCPAccept.InitSocket IN
+17.09.2024 22:29:56.38 - TModbusTCPServer.OnClientDisconnect
+17.09.2024 22:34:04.365 - TModbusTCPServer.Stop
+17.09.2024 22:34:04.365 - TTCPAccept.StopThread IN
+17.09.2024 22:34:04.366 - TTCPAccept.Execute OUT
+17.09.2024 22:34:04.367 - TTCPAccept.StopThread OUT
+17.09.2024 22:34:04.367 - TTCPAccept.Destroy IN
+17.09.2024 22:34:04.367 - TTCPAccept.Destroy OUT
